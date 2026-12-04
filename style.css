@@ -1,5 +1,27 @@
-body { max-width: 75ch; margin: 2em auto; padding: 0 1em;
-       font: 16px/1.5 serif; color: #111; background: #fff; }
-pre  { background: #f6f6f6; border: 1px solid #ddd;
-       padding: .5em; overflow-x: auto; }
-a { color: #00e } a:visited { color: #551a8b }
+body {
+    margin: 2em auto;
+    padding: 0 1em;
+    box-sizing: border-box;
+    color: #111;
+    background: #fff;
+    font: 1em serif;
+}
+
+main {
+    margin: 2em auto;
+    padding: 2px 20px 20px 20px;
+}
+
+a {
+    color: #00e
+} 
+
+a:visited {
+    color: #551a8b
+}
+
+.noborder {
+    border: 0;
+    margin: 0;
+}
+

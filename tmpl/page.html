@@ -3,16 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name=="viewport" content="width=device-width, initial-scale=1">
-<title>ovah/$title.escapehtml$</title>
+<title>$title.escapehtml$</title>
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-<header>
-    <nav><a href="/">home</a> * <a href="/notes/">notes</a></nav>
-</header>
+<table>
+    <tbody>
+    <tr>
+        <td class="noborder">
+        <img src="logo.png" alt="logo" width="54" height="54">
+        </td>
+        <td class="noborder">
+        <a style="font-size: 1.5em">$title.escapehtml$</a>
+        <br>
+        <br>
+        $nav$
+        </td>
+    </tr>
+    </tbody>
+</table>
+<hr>
 <main>
     $body$
 </main>
-<footer>2026 ovah * <a href="mailto:site@ovah.dev">email</a></footer>
+<hr>
+<footer>2026 ovah <a href="mailto:site@ovah.dev">email</a></footer>
 </body>
 </html>
