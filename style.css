@@ -1,0 +1,5 @@
+body { max-width: 75ch; margin: 2em auto; padding: 0 1em;
+       font: 16px/1.5 serif; color: #111; background: #fff; }
+pre  { background: #f6f6f6; border: 1px solid #ddd;
+       padding: .5em; overflow-x: auto; }
+a { color: #00e } a:visited { color: #551a8b }
