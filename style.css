@@ -40,6 +40,10 @@ a.badinterwiki:before {content: url(../img/moin-inter.png); margin: 0 0.2em;}
 a.interwiki:before {content: url(../img/moin-inter.png); margin: 0 0.2em;}
 a.action:before {content: url(../img/moin-action.png); margin: 0 0.2em;}
 
+a:link {
+    text-decoration: none;
+}
+
 .noborder {
     border: 0;
     margin: 0;
