@@ -1,6 +1,7 @@
 #!/bin/sh
 set -e
 
+REPO="$PWD"
 LOWDOWN_TAG=VERSION_1_4_0
 
 if ! command -v lowdown >/dev/null 2>&1; then
@@ -10,7 +11,7 @@ if ! command -v lowdown >/dev/null 2>&1; then
   ./configure
   make
   export PATH="/tmp/lowdown-$LOWDOWN_TAG:$PATH"
-  cd "$OLDPWD"
+  cd "$REPO"
 fi
 
 make
