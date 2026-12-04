@@ -1,7 +1,7 @@
 #!/bin/sh
 set -e
 
-LOWDOWN_TAG=VERSION_2_0_2
+LOWDOWN_TAG=VERSION_1_4_0
 
 if ! command -v lowdown >/dev/null 2>&1; then
   cd /tmp
